@@ -55,7 +55,7 @@ Each block has **one owner** (someone with some experience) and **one to three m
 | Debug & programming | [`circuits/debug-programming/`](circuits/debug-programming/) | SWD header, UART header, status LEDs, test points | | |
 | HV interface & indicators | [`circuits/hv-interface/`](circuits/hv-interface/) | LV/HV switches, pre-charge & contactor LEDs, status LEDs | | |
 | Driver inputs | [`circuits/driver-inputs/`](circuits/driver-inputs/) | Pedal + buttons/switches: 12 V → 3.3 V conditioning | |Samarth|
-| Lighting | [`circuits/lighting/`](circuits/lighting/) | MOSFETs that switch the 12 V lights | | |
+| Lighting | [`circuits/lighting/`](circuits/lighting/) | MOSFETs that switch the 12 V lights | |Khushboo |
 | CAN | [`circuits/can/`](circuits/can/) | CAN transceiver, protection, termination | | |
 | Power | [`circuits/power/`](circuits/power/) | 12 V input protection → 3.3 V regulator | | Owen, Sahil|
 | MCU core | [`circuits/mcu-core/`](circuits/mcu-core/) | The STM32 chip, decoupling, crystal, reset, boot | |Owen, Sahil, Samarth|
