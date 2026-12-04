@@ -51,12 +51,12 @@ Each block has **one owner** (someone with some experience) and **one to three m
 | Block | Folder | What it is | Owner | Members |
 |---|---|---|---|---|
 | Connectors | [`circuits/connectors/`](circuits/connectors/) | Every wire that enters or leaves the board | |Cindy|
-| Display | [`circuits/display/`](circuits/display/) | Driver LCD over I²C | | |
+| Display | [`circuits/display/`](circuits/display/) | Driver LCD over I²C | | Haydn|
 | Debug & programming | [`circuits/debug-programming/`](circuits/debug-programming/) | SWD header, UART header, status LEDs, test points | | |
 | HV interface & indicators | [`circuits/hv-interface/`](circuits/hv-interface/) | LV/HV switches, pre-charge & contactor LEDs, status LEDs | | |
-| Driver inputs | [`circuits/driver-inputs/`](circuits/driver-inputs/) | Pedal + buttons/switches: 12 V → 3.3 V conditioning | |Samarth|
-| Lighting | [`circuits/lighting/`](circuits/lighting/) | MOSFETs that switch the 12 V lights | |Khushboo |
-| CAN | [`circuits/can/`](circuits/can/) | CAN transceiver, protection, termination | | |
+| Driver inputs | [`circuits/driver-inputs/`](circuits/driver-inputs/) | Pedal + buttons/switches: 12 V → 3.3 V conditioning | |Samarth, Shnehasish, Haydn|
+| Lighting | [`circuits/lighting/`](circuits/lighting/) | MOSFETs that switch the 12 V lights | |Khushboo, Haydn |
+| CAN | [`circuits/can/`](circuits/can/) | CAN transceiver, protection, termination | | Lucas|
 | Power | [`circuits/power/`](circuits/power/) | 12 V input protection → 3.3 V regulator | | Owen, Sahil|
 | MCU core | [`circuits/mcu-core/`](circuits/mcu-core/) | The STM32 chip, decoupling, crystal, reset, boot | |Owen, Sahil, Samarth|
 
