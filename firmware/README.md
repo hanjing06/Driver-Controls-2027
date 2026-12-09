@@ -47,7 +47,7 @@ More detail: [`docs/architecture.md`](docs/architecture.md), [`docs/can-messages
 | 2 | Send drive commands from the STM32 to the motor controllers | [`integration-test/02-motor-controller/`](integration-test/02-motor-controller/) | Samarth, Lucas, Shnehasish |
 | 3 | Read BMS telemetry | [`integration-test/03-bms-telemetry/`](integration-test/03-bms-telemetry/) | Khushboo|
 | 4 | Test the real accelerator pedal end to end | [`integration-test/04-accel-pedal/`](integration-test/04-accel-pedal/) | Owen, Sahil|
-| 5 | Write the test procedure and record results | [`integration-test/test-log.md`](integration-test/test-log.md) | |
+| 5 | Write the test procedure and record results | [`integration-test/test-log.md`](integration-test/test-log.md) | Luca, Athith|
 
 Five tasks, one per person. Pair newer members with someone who has used a microcontroller before. Motor and BMS tests involve the high-voltage system, so **read the [safety section](integration-test/README.md#safety) first**.
 
